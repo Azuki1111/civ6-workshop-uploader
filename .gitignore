@@ -1,0 +1,5 @@
+# 只发布 release/ 与 README，其余（源码、文档、工具）保留本地不入库
+/*
+!/release/
+!README.md
+!.gitignore
